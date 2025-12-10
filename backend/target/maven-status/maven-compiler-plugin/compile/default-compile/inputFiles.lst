@@ -1,0 +1,7 @@
+D:\Alexandra\IA_usuarios\backend\src\main\java\com\ejemplo\gestorusuarios\controller\UsuarioController.java
+D:\Alexandra\IA_usuarios\backend\src\main\java\com\ejemplo\gestorusuarios\entity\Usuario.java
+D:\Alexandra\IA_usuarios\backend\src\main\java\com\ejemplo\gestorusuarios\exception\UsuarioDuplicadoException.java
+D:\Alexandra\IA_usuarios\backend\src\main\java\com\ejemplo\gestorusuarios\exception\UsuarioNoEncontradoException.java
+D:\Alexandra\IA_usuarios\backend\src\main\java\com\ejemplo\gestorusuarios\GestorUsuariosApplication.java
+D:\Alexandra\IA_usuarios\backend\src\main\java\com\ejemplo\gestorusuarios\repository\UsuarioRepository.java
+D:\Alexandra\IA_usuarios\backend\src\main\java\com\ejemplo\gestorusuarios\service\UsuarioService.java

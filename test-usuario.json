@@ -1,0 +1,8 @@
+{
+  "idUsuario": "TEST001",
+  "nombre": "Test",
+  "apellidos": "Usuario",
+  "rol": "Admin",
+  "agencia": "Test Agency",
+  "sistema": "Test System"
+}
