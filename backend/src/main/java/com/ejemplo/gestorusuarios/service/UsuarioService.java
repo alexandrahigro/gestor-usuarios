@@ -24,7 +24,7 @@ public class UsuarioService {
         validarCamposObligatorios(usuario);
 
         // Validar que el usuario no exista
-        if (usuarioRepository.existsById(usuario.getIdUsuario())) {
+        if (existeUsuario(usuario.getIdUsuario())) {
             throw new UsuarioDuplicadoException("Ya existe un usuario con ID: " + usuario.getIdUsuario());
         }
 
@@ -86,7 +86,7 @@ public class UsuarioService {
      */
     public void eliminarUsuario(String idUsuario) {
         // Verificar que el usuario existe antes de eliminar
-        if (!usuarioRepository.existsById(idUsuario)) {
+        if (!existeUsuario(idUsuario)) {
             throw new UsuarioNoEncontradoException("No se puede eliminar. Usuario no encontrado con ID: " + idUsuario);
         }
 
@@ -149,5 +149,12 @@ public class UsuarioService {
         }
 
         return resultado.toString();
+    }
+
+    /**
+     * Método helper para verificar si existe un usuario sin usar count_big
+     */
+    private boolean existeUsuario(String idUsuario) {
+        return !usuarioRepository.findByIdUsuario(idUsuario).isEmpty();
     }
 }

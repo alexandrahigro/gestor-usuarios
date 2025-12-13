@@ -1,0 +1,15 @@
+# Maven
+target/
+
+# Logs
+*.log
+
+# Compiled files
+*.class
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
